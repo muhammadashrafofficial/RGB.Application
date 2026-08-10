@@ -2,30 +2,26 @@
 
 A simple Android application built with Kotlin that demonstrates navigation between multiple Activities using buttons and Intents.
 
+## About The App
+
+RGB Color App is a simple Android application that contains three buttons:
+
+- Red
+- Green
+- Blue
+
+When the user clicks on any button, the application navigates to a separate Activity with the corresponding background color.
+
 ## Features
 
-- Three color buttons: Red, Green, and Blue
-- Each button opens a separate Activity.
-- Each Activity displays a different background color.
-- Navigation is implemented using Android Intents.
-- Back button handling to exit the application.
+- Simple and clean user interface.
+- Three color buttons.
+- Red color screen.
+- Green color screen.
+- Blue color screen.
+- Navigation between Activities.
+- Uses Android Intents.
+- Back button handling.
 
-## Technologies Used
-
-- Kotlin
-- Android Studio
-- Android SDK
-- XML
-- Activities
-- Intents
-
-## App Flow
-
-```text
-MainActivity
-│
-├── Red Button → RedActivity
-│
-├── Green Button → GreenActivity
-│
-└── Blue Button → BlueActivity
+## Author
+Mohammed Ashraf
